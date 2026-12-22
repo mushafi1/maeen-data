@@ -19,3 +19,12 @@ A file whose licence has not been confirmed is never published here.
 
 ملفات اختيارية لتطبيق مَعين، يُنزّلها التطبيق عند طلب المستخدم فقط. كل ملف مذكور هنا بمصدره وترخيصه وبصمته، ولا يُرفع ملف لم يثبت ترخيصه.
 حزمة المعرفة `knowledge-v1`: تفاسير الطبري وابن كثير والبغوي والسعدي، وإعراب الآيات، وصرف الكلمات، وأسباب النزول، من مركز تفسير للدراسات القرآنية (tafsir.net) بترخيص CC BY 4.0.
+
+## adhan
+
+- Files: `adhan/*.mp3` (19 recordings), checksums in `adhan/SHA256SUMS`.
+- Source: [Kiwifu/adhan-mp3](https://github.com/Kiwifu/adhan-mp3) on GitHub. The repository states that the recordings are "Free for Islamic apps, prayer-time software, and personal use". The MAEEN developer confirmed their use on 2026-12-22.
+- Changes: loudness normalised to about -14 LUFS (true peak below 0 dBFS), mono, re-encoded as MP3 (64 kbps for high-quality sources, 32 kbps for low-bitrate sources). No cutting or other editing.
+- The app downloads a recording only when the user chooses it.
+
+الأذانات: 19 تسجيلًا من مستودع Kiwifu/adhan-mp3 الذي ينص على أنها مجانية للتطبيقات الإسلامية وبرامج مواقيت الصلاة والاستخدام الشخصي، وبموافقة مطوّر مَعين. وُحّد ارتفاع الصوت وأعيد الترميز دون قص.
