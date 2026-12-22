@@ -1,12 +1,12 @@
 # maeen-data
 
 Optional data files for the MAEEN (مَعين) app, downloaded by the app only when the user asks for them.
-Each file is published as a GitHub release asset. Every file is listed here with its source, its licence and its SHA-256.
+Each file is stored in this repository and downloaded from raw.githubusercontent.com. Every file is listed here with its source, its licence and its SHA-256.
 A file whose licence has not been confirmed is never published here.
 
 ## knowledge-v1
 
-- File: `knowledge-v1.pack` (release `knowledge-v1`), 23,358,241 bytes
+- File: `knowledge/knowledge-v1.pack`, 23,358,241 bytes
 - SHA-256: `9d19a2a5c57c74b765e72bc3e6c6791e46721c0b55bd8b8951551405eaf8fcd5`
 - Contents: the tafsirs of al-Tabari (Jami' al-Bayan), Ibn Kathir, al-Baghawi (Ma'alim al-Tanzil) and al-Sa'di, verse i'rab, word sarf, and asbab al-nuzul, one gzip-compressed JSON file per surah, in a single pack.
 - Source: `quran.db` from the dataset [tafsircenter/tafsir-mcp-data](https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data) on Hugging Face.
